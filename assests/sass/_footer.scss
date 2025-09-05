@@ -1,0 +1,57 @@
+@use "variables" as w;
+
+footer{
+display: flex;   
+flex-flow: row;
+align-items: end;
+justify-content: space-around;
+padding: 1vh;
+background: linear-gradient(w.$col1 ,w.$col2);
+border: 20px 0 0 0;
+border-color: w.$col4;
+border-style: dashed;
+padding: 2vh;
+color: w.$col3B;
+
+    @include w.cel{
+    border-width: 5px;    
+    }   
+
+    .soc{
+    height: 5vh;
+    width: auto;
+    padding: 5px;
+    margin: 2px;
+        
+        @include w.cel{
+        height: 4vh;    
+        }
+
+        .blue{
+        @extend %soc;
+        border-width: 3px 0 3px 3px;
+        }
+
+        .ins{
+        @extend %soc;
+        border-width: 3px 0 3px 0;
+        }
+
+        .git{
+        @extend %soc;
+        border-width: 3px 3px 3px 0;
+        background-color: whitesmoke;
+            
+            @include w.cel{
+            display: none;      
+            }
+        }
+
+        h2{    
+            @include w.cel{
+            display: none;     
+            }    
+        }    
+    }
+
+}

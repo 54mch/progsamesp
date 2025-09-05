@@ -1,0 +1,38 @@
+@use "variables" as w;
+
+header{
+display: grid;
+text-decoration: none;
+background: linear-gradientb(w.$col2 ,w.$col1);   
+    
+    .logo{
+    height: 8vh;
+    width: auto;
+    background-color: w.$col3B;
+    padding: 10px;
+    margin: 2vh;
+    }
+
+    nav{
+    display: flex;
+    flex-flow: row wrap; 
+    justify-content: space-between;
+    align-items: start;   
+    list-style-type: none;
+    border-width: 1vh;
+    border-radius: 15%;
+        
+         a{
+        margin: 0 2vh;
+        padding: 1vh;
+        border-width: .75vh;
+        border-style: double;
+        background: black;
+        border-color: whitesmoke;
+        color:rgba(14, 220, 14, 1) ;
+        text-align: center;
+        text-decoration: none;
+    }     
+    }
+
+}
